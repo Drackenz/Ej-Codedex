@@ -1,0 +1,1 @@
+este repositorio se basa en la practica de comandos y sus usos en la terminal, asi mismo, para el uso adecuado de github 
